@@ -1,0 +1,36 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+#Environment variables
+.env
+
+#Local Models
+data/models/
+
+#User Docs
+data/document/
+
+# Local databases
+data/database/
+
+# Generated content
+data/output/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

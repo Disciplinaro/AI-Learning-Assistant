@@ -1,0 +1,46 @@
+# LLM orchestration
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-chroma
+
+# Local vector database
+chromadb
+
+# Embeddings and document processing
+sentence-transformers
+pymupdf
+
+# API and configuration
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+
+# Local speech recognition
+faster-whisper
+
+# Local text-to-speech
+piper-tts
+
+# Audio processing
+soundfile
+numpy
+
+# Online model integration
+openai
+
+# PDF generation
+reportlab
+
+# Database
+sqlalchemy
+
+# Testing
+pytest
+pytest-asyncio
+
+# Utilities
+python-dotenv
+httpx
