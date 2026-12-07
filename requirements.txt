@@ -23,6 +23,7 @@ faster-whisper
 
 # Local text-to-speech
 piper-tts
+chatterbox-tts
 
 # Audio processing
 soundfile
